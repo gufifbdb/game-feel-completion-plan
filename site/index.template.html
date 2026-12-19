@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f8">
+  <meta name="description" content="搜索 PC 游戏中文支持和 DS5 支持 MOD 资料。">
+  <title>手感补完计划 · 游戏 MOD 资料库</title>
+  <style>/*__STYLES__*/</style>
+</head>
+<body id="top">
+  <a class="skip" href="#catalog">跳到资料列表</a>
+  <header class="top shell">
+    <a class="brand" href="#top">手感补完计划</a>
+    <div class="search-area" role="search">
+      <label class="visually-hidden" for="search">搜索游戏或 MOD</label>
+      <div class="search-box">
+        <input id="search" type="search" placeholder="搜索游戏名、MOD 或作者…" aria-describedby="search-help" autocomplete="off">
+        <button id="clear-search" class="clear-search" type="button" aria-label="清空搜索" hidden>清空</button>
+      </div>
+      <p id="search-help">支持中英文、别名、多个关键词和少量英文拼写纠错</p>
+    </div>
+    <a class="about-link" href="#about">关于</a>
+  </header>
+  <main class="shell">
+    <section id="catalog" class="catalog" aria-label="游戏 MOD 资料">
+      <div class="filter-row filter-row-main">
+        <div class="tabs" role="tablist" aria-label="资料范围">
+          <button id="tab-all" class="tab active" type="button" role="tab" aria-selected="true" aria-controls="cards" data-section="all">全部</button>
+          <button id="tab-zh" class="tab" type="button" role="tab" aria-selected="false" aria-controls="cards" tabindex="-1" data-section="zh">中文支持</button>
+          <button id="tab-ds5" class="tab" type="button" role="tab" aria-selected="false" aria-controls="cards" tabindex="-1" data-section="ds5">DS5 支持</button>
+        </div>
+        <p id="section-count" class="count row-count" role="status" aria-live="polite" aria-atomic="true">0 条结果</p>
+      </div>
+      <div id="ds5-kinds" class="filter-row filter-row-sub" role="group" aria-label="DS5 支持类型" hidden>
+        <div class="subtabs">
+          <button id="ds5-kind-native" class="subtab" type="button" aria-pressed="false" data-kind="native">原生支持</button>
+          <button id="ds5-kind-mod" class="subtab" type="button" aria-pressed="false" data-kind="mod">MOD 支持</button>
+        </div>
+      </div>
+      <div id="cards" class="cards" role="tabpanel" aria-labelledby="tab-all"></div>
+      <div id="empty" class="empty" hidden>
+        <h1>没有找到相关资料</h1>
+        <p>试试部分游戏名，或清除搜索条件。</p>
+        <button id="clear" type="button">重置搜索</button>
+      </div>
+    </section>
+  </main>
+  <footer id="about" class="footer shell">
+    <p>共 <span id="total">0</span> 条资料 · <span id="updated"></span></p>
+    <p>资料仅保留作者或官方原链接与作者名，请以原发布页为准。</p>
+    <p>代码 MIT · 目录 CC BY 4.0 · 署名：手感补完计划贡献者。第三方游戏与 MOD 素材不在许可范围内。<a href="LICENSE-DATA.md">许可说明</a></p>
+  </footer>
+  <script type="application/json" id="catalog-data">/*__DATA__*/</script>
+  <script>/*__APP__*/</script>
+</body>
+</html>
