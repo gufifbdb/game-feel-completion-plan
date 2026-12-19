@@ -29,7 +29,7 @@ node scripts/build.mjs
 
 ## 社区协作
 
-`.github/ISSUE_TEMPLATE/` 和 `.github/PULL_REQUEST_TEMPLATE.md` 提供投稿模板。玩家可用 Issue 投稿，贡献者可用 Pull Request 补充目录；合并前需核对作者与原链接。当前只有本地 Git 仓库，尚未创建远程仓库，因此还没有公开投稿地址。
+`.github/ISSUE_TEMPLATE/` 和 `.github/PULL_REQUEST_TEMPLATE.md` 提供投稿模板。玩家可通过 [GitHub Issue](https://github.com/gufifbdb/game-feel-completion-plan/issues) 投稿，贡献者可通过 [Pull Request](https://github.com/gufifbdb/game-feel-completion-plan/pulls) 补充目录；合并前需核对作者与原链接。项目公开仓库地址：[gufifbdb/game-feel-completion-plan](https://github.com/gufifbdb/game-feel-completion-plan)。目前已发布仓库源码与离线网页，GitHub Pages 尚未启用。
 
 静态页面可免费使用 GitHub Pages，无需购买服务器。公开仓库开启 Pages 后可使用 `https://用户名.github.io/仓库名/` 项目站地址；自定义域名可选。上线前应根据 GitHub 当前条款确认项目符合 Pages 使用范围。
 
