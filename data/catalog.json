@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-19",
+  "lastUpdated": "2026-12-20",
   "contentLicense": "CC-BY-4.0; see LICENSE-DATA.md for scope and attribution",
   "contentAttribution": "手感补完计划贡献者",
   "entries": [
@@ -14,37 +14,6 @@
       "links": [
         "https://github.com/RandolphVI/ThePaleBeyond_Chinese"
       ]
-    },
-    {
-      "id": "death-stranding-2-native-ds5",
-      "section": "ds5",
-      "kind": "native",
-      "game": "死亡搁浅2：冥滩之上",
-      "gameAliases": [
-        "死亡搁浅2",
-        "死亡搁浅二",
-        "DEATH STRANDING 2",
-        "DS2"
-      ],
-      "title": "Death Stranding 2 DualSense 原生支持",
-      "author": "Nixxes",
-      "links": [],
-      "features": {
-        "adaptiveTriggers": "unknown",
-        "haptics": "unknown"
-      },
-      "evidence": {
-        "adaptiveTriggers": {
-          "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
-          "status": "not-listed",
-          "observed": "not-listed"
-        },
-        "haptics": {
-          "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
-          "status": "not-listed",
-          "observed": "not-listed"
-        }
-      }
     },
     {
       "id": "athanasy-zh",
@@ -2915,7 +2884,11 @@
         }
       },
       "gameAliases": [
-        "Death Stranding 2: On the Beach"
+        "Death Stranding 2: On the Beach",
+        "死亡搁浅2",
+        "死亡搁浅二",
+        "DEATH STRANDING 2",
+        "DS2"
       ]
     },
     {
