@@ -206,7 +206,7 @@
       "id": "tomb-raider-2013-dualsense",
       "section": "ds5",
       "kind": "controller-mod",
-      "game": "古墓丽影（2013）",
+      "game": "古墓丽影",
       "gameAliases": [
         "Tomb Raider (2013)",
         "古墓丽影9",
@@ -283,7 +283,7 @@
       "id": "tr2013-simplified-chinese",
       "section": "zh",
       "kind": "patch",
-      "game": "古墓丽影（2013）",
+      "game": "古墓丽影",
       "gameAliases": [
         "Tomb Raider (2013)",
         "古墓丽影9",
@@ -295,26 +295,6 @@
         "https://www.nexusmods.com/tombraider2013/mods/207",
         "https://github.com/intergra/TR2013-Simplified-Chinese"
       ]
-    },
-    {
-      "id": "sottr-dualsense-buttons-rumble-fix",
-      "section": "ds5",
-      "kind": "ui-mod",
-      "game": "古墓丽影：暗影",
-      "gameAliases": [
-        "Shadow of the Tomb Raider",
-        "古墓丽影11",
-        "SOTTR"
-      ],
-      "title": "DualSense Button Icons Mod and Rumble Fix (Steam only)",
-      "author": "merychxrry",
-      "links": [
-        "https://www.nexusmods.com/shadowofthetombraider/mods/559"
-      ],
-      "features": {
-        "adaptiveTriggers": "unknown",
-        "haptics": "unknown"
-      }
     },
     {
       "id": "rottr-ps5-buttons",
@@ -340,7 +320,7 @@
       "id": "tr2013-playstation-buttons",
       "section": "ds5",
       "kind": "ui-mod",
-      "game": "古墓丽影（2013）",
+      "game": "古墓丽影",
       "gameAliases": [
         "Tomb Raider (2013)",
         "古墓丽影9",
