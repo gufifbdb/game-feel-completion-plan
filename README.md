@@ -25,6 +25,8 @@ node scripts/build.mjs
 
 游戏资料保存在 `data/catalog.json`。DS5 的自适应扳机与触觉反馈分别记录；只有来源明确说明时才标为支持或不支持。收录范围、字段规则和投稿要求见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。欢迎通过 [Issue](https://github.com/gufifbdb/shougan-buwan-jihua/issues) 提供线索，或提交 [Pull Request](https://github.com/gufifbdb/shougan-buwan-jihua/pulls)。
 
+中文补丁和翻译修正卡片统一显示 **中文支持** 标签；DS5 条目沿用 **原生支持** 或 **MOD 支持** 标签。全部列表、分类列表和搜索结果均保留类型标记。
+
 ## 许可
 
 项目代码与文档采用 MIT 许可（见 [`LICENSE`](LICENSE)）；项目自编目录说明按有限权利范围采用 CC BY 4.0（见 [`LICENSE-DATA.md`](LICENSE-DATA.md)）。这些许可不覆盖第三方游戏、MOD 文件、图片或其他材料。

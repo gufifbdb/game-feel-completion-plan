@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-22",
   "contentLicense": "CC-BY-4.0; see LICENSE-DATA.md for scope and attribution",
   "contentAttribution": "手感补完计划贡献者",
   "entries": [
@@ -831,21 +831,6 @@
       "author": "ccboxes（上传：inkdesign）",
       "links": [
         "https://www.nexusmods.com/masseffectlegendaryedition/mods/1370"
-      ]
-    },
-    {
-      "id": "dmc5-cutscene-subtitle-fix",
-      "section": "zh",
-      "kind": "translation-fix",
-      "game": "鬼泣5",
-      "gameAliases": [
-        "Devil May Cry 5",
-        "DMC5"
-      ],
-      "title": "All Cut Scenes Subtitle Fix for Chinese (Simplified) Japanese and English",
-      "author": "Ptilopsis（上传：Teapplesauce）",
-      "links": [
-        "https://www.nexusmods.com/devilmaycry5/mods/4617"
       ]
     },
     {
