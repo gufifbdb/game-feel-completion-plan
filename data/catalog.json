@@ -60,14 +60,15 @@
       "title": "QuantumBreak Simplified Chinese",
       "author": "NoWindNoMoon",
       "links": [
-        "https://www.nexusmods.com/quantumbreak/mods/12"
+        "https://www.nexusmods.com/quantumbreak/mods/12",
+        "https://github.com/intergra/QuantumBreak_Simplified_Chinese"
       ]
     },
     {
       "id": "alan-wake-remastered-zh-no-wind-no-moon",
       "section": "zh",
       "kind": "patch",
-      "game": "心灵杀手重制版",
+      "game": "心灵杀手：重制版",
       "gameAliases": [
         "Alan Wake Remastered",
         "心灵杀手复刻版",
@@ -76,7 +77,8 @@
       "title": "AlanWake Remastered Simplified Chinese",
       "author": "NoWindNoMoon",
       "links": [
-        "https://www.nexusmods.com/alanwakeremastered/mods/31"
+        "https://www.nexusmods.com/alanwakeremastered/mods/31",
+        "https://github.com/intergra/AlanWakeRemastered_Simplified_Chinese"
       ]
     },
     {
@@ -92,7 +94,8 @@
       "title": "Life is Strange Simplified Chinese",
       "author": "NoWindNoMoon",
       "links": [
-        "https://www.nexusmods.com/lifeistrange/mods/115"
+        "https://www.nexusmods.com/lifeistrange/mods/115",
+        "https://github.com/intergra/Life_is_Strange_Simplified_Chinese"
       ]
     },
     {
@@ -142,14 +145,15 @@
       "title": "DOOM_Eternal_Chinese_Font",
       "author": "NoWindNoMoon",
       "links": [
-        "https://www.nexusmods.com/doometernal/mods/1691"
+        "https://www.nexusmods.com/doometernal/mods/1691",
+        "https://github.com/intergra/DOOM_Eternal_Chinese_Font"
       ]
     },
     {
       "id": "doom-2016-simplified-chinese",
       "section": "zh",
       "kind": "patch",
-      "game": "毁灭战士（2016）",
+      "game": "毁灭战士",
       "gameAliases": [
         "DOOM (2016)",
         "毁灭战士4",
@@ -664,7 +668,8 @@
       "title": "Onimusha DualSense Haptics",
       "author": "AInine",
       "links": [
-        "https://www.nexusmods.com/onimushawayofthesword/mods/137"
+        "https://www.nexusmods.com/onimushawayofthesword/mods/137",
+        "https://github.com/AInine9/Onimusha-DualSense"
       ],
       "features": {
         "adaptiveTriggers": "unknown",
@@ -834,22 +839,6 @@
       ]
     },
     {
-      "id": "sekiro-for-the-sake-of-ashina-chinese",
-      "section": "zh",
-      "kind": "patch",
-      "game": "只狼：影逝二度",
-      "gameAliases": [
-        "Sekiro: Shadows Die Twice",
-        "Sekiro",
-        "只狼"
-      ],
-      "title": "For the Sake of Ashina-Chinese Translation",
-      "author": "Etsoncius",
-      "links": [
-        "https://www.nexusmods.com/sekiro/mods/3052"
-      ]
-    },
-    {
       "id": "skyrim-after-civil-war-zh",
       "section": "zh",
       "kind": "patch",
@@ -968,7 +957,8 @@
       "title": "007 First Light Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/007FirstLight_SimplifiedChinese"
+        "https://github.com/intergra/007FirstLight_SimplifiedChinese",
+        "https://www.nexusmods.com/007firstlight/mods/262"
       ]
     },
     {
@@ -983,7 +973,8 @@
       "title": "Alan Wake's American Nightmare Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese"
+        "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese",
+        "https://www.nexusmods.com/alanwakesamericannightmare/mods/8"
       ]
     },
     {
@@ -998,7 +989,8 @@
       "title": "Alan Wake Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/AlanWake_Simplified_Chinese"
+        "https://github.com/intergra/AlanWake_Simplified_Chinese",
+        "https://www.nexusmods.com/alanwake/mods/21"
       ]
     },
     {
