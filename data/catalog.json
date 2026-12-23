@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "contentLicense": "CC-BY-4.0; see LICENSE-DATA.md for scope and attribution",
   "contentAttribution": "手感补完计划贡献者",
   "entries": [
@@ -8,18 +8,27 @@
       "id": "pale-beyond-zh",
       "section": "zh",
       "kind": "patch",
-      "game": "The Pale Beyond",
+      "game": "苍白彼岸",
       "title": "The Pale Beyond 简体中文汉化补丁",
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/ThePaleBeyond_Chinese"
-      ]
+      ],
+      "gameAliases": [
+        "The Pale Beyond"
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "游侠网与巴哈姆特攻略使用的中文名"
+        }
+      }
     },
     {
       "id": "athanasy-zh",
       "section": "zh",
       "kind": "patch",
-      "game": "Athanasy",
+      "game": "阿萨纳西",
       "gameAliases": [
         "Athanasy"
       ],
@@ -27,7 +36,13 @@
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/Athanasy_Chinese"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova GameDB 使用的中文名"
+        }
+      }
     },
     {
       "id": "blood-of-dawnwalker-ds-prompts",
@@ -155,6 +170,7 @@
       "kind": "patch",
       "game": "毁灭战士",
       "gameAliases": [
+        "DOOM",
         "DOOM (2016)",
         "毁灭战士4",
         "DOOM2016"
@@ -380,11 +396,12 @@
       "id": "control-dualsense-triggers",
       "section": "ds5",
       "kind": "controller-mod",
-      "game": "控制：终极版",
+      "game": "控制-终极合辑",
       "gameAliases": [
         "Control Ultimate Edition",
         "Control",
-        "控制"
+        "控制",
+        "控制：终极版"
       ],
       "title": "Control DualSense Mod",
       "author": "tpetsas",
@@ -395,6 +412,12 @@
       "features": {
         "adaptiveTriggers": "supported",
         "haptics": "unknown"
+      },
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "常用简体中文游戏名；未声称为本轮直连商店页核实"
+        }
       }
     },
     {
@@ -421,11 +444,12 @@
       "id": "doom-2016-dualsense-triggers",
       "section": "ds5",
       "kind": "controller-mod",
-      "game": "毁灭战士（2016）",
+      "game": "毁灭战士",
       "gameAliases": [
         "DOOM",
         "DOOM (2016)",
-        "DOOM 2016"
+        "DOOM 2016",
+        "毁灭战士（2016）"
       ],
       "title": "DOOM (2016) DualSense Mod",
       "author": "tpetsas",
@@ -436,6 +460,12 @@
       "features": {
         "adaptiveTriggers": "supported",
         "haptics": "unknown"
+      },
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "常用简体中文游戏名；未声称为本轮直连商店页核实"
+        }
       }
     },
     {
@@ -515,22 +545,6 @@
       ]
     },
     {
-      "id": "fnv-fozh-traditional-chinese",
-      "section": "zh",
-      "kind": "patch",
-      "game": "辐射：新维加斯",
-      "gameAliases": [
-        "Fallout: New Vegas",
-        "FNV",
-        "FOZH"
-      ],
-      "title": "FOZH - New Vegas Traditional Chinese Localization",
-      "author": "jjyao88",
-      "links": [
-        "https://www.nexusmods.com/newvegas/mods/88176"
-      ]
-    },
-    {
       "id": "mhwi-chinese-translation-renew",
       "section": "zh",
       "kind": "translation-fix",
@@ -549,26 +563,10 @@
       ]
     },
     {
-      "id": "mhwilds-reframework-chinese-fonts",
-      "section": "zh",
-      "kind": "patch",
-      "game": "怪物猎人：荒野",
-      "gameAliases": [
-        "Monster Hunter Wilds",
-        "MHWs",
-        "REFramework"
-      ],
-      "title": "REFramework Add Chinese Fonts",
-      "author": "Modbai007",
-      "links": [
-        "https://www.nexusmods.com/monsterhunterwilds/mods/226"
-      ]
-    },
-    {
       "id": "cp2077-mod-menu-chinese-font",
       "section": "zh",
       "kind": "translation-fix",
-      "game": "赛博朋克2077",
+      "game": "赛博朋克 2077",
       "gameAliases": [
         "Cyberpunk 2077",
         "CP2077",
@@ -578,7 +576,13 @@
       "author": "ZHANG（上传：ZHANGpablo）",
       "links": [
         "https://www.nexusmods.com/cyberpunk2077/mods/24048"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "source": "https://store.steampowered.com/app/1091500/Cyberpunk_2077/?l=schinese",
+          "status": "steam-schinese-title"
+        }
+      }
     },
     {
       "id": "kcd2-better-chinese-font",
@@ -600,7 +604,7 @@
       "id": "witcher3-ciwei-dual-subtitles",
       "section": "zh",
       "kind": "translation-fix",
-      "game": "巫师3：狂猎",
+      "game": "巫师3：狂猎 — 重制版",
       "gameAliases": [
         "The Witcher 3: Wild Hunt",
         "The Witcher 3: Wild Hunt — Remastered",
@@ -613,7 +617,13 @@
       "links": [
         "https://steamcommunity.com/sharedfiles/filedetails/?id=3856239552",
         "https://www.nexusmods.com/witcher3/mods/12805"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "source": "https://store.steampowered.com/api/appdetails?appids=292030&cc=cn&l=schinese",
+          "status": "steam-schinese-title"
+        }
+      }
     },
     {
       "id": "re4-remake-dualsense-enhanced",
@@ -652,8 +662,8 @@
         "https://github.com/AInine9/Onimusha-DualSense"
       ],
       "features": {
-        "adaptiveTriggers": "unknown",
-        "haptics": "unknown"
+        "adaptiveTriggers": "supported",
+        "haptics": "supported"
       }
     },
     {
@@ -778,21 +788,28 @@
       "id": "control-simplified-chinese-localization-fix",
       "section": "zh",
       "kind": "translation-fix",
-      "game": "控制",
+      "game": "控制-终极合辑",
       "gameAliases": [
+        "Control Ultimate Edition",
         "Control"
       ],
       "title": "Simplified Chinese Localization Fix",
       "author": "inkdesign",
       "links": [
         "https://www.nexusmods.com/control/mods/168"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "常用简体中文游戏名；未声称为本轮直连商店页核实"
+        }
+      }
     },
     {
       "id": "control-resonant-simplified-chinese-fix",
       "section": "zh",
       "kind": "translation-fix",
-      "game": "CONTROL Resonant",
+      "game": "控制: 共振",
       "gameAliases": [
         "Control Resonant"
       ],
@@ -800,7 +817,14 @@
       "author": "inkdesign",
       "links": [
         "https://www.nexusmods.com/controlresonant/mods/16"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "source": "https://store.steampowered.com/api/appdetails?appids=3669870&l=schinese&cc=cn",
+          "status": "steam-schinese-title",
+          "field": "data.name"
+        }
+      }
     },
     {
       "id": "mass-effect-legendary-edition-zh",
@@ -887,7 +911,7 @@
       "id": "dead-in-antares-chinese",
       "section": "zh",
       "kind": "patch",
-      "game": "Dead in Antares",
+      "game": "死于安塔瑞斯主星",
       "gameAliases": [
         "Dead in Antares"
       ],
@@ -895,13 +919,19 @@
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/DeadInAntares_Chinese"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova GameDB 使用的中文名"
+        }
+      }
     },
     {
       "id": "esoteric-ebb-chinese",
       "section": "zh",
       "kind": "patch",
-      "game": "Esoteric Ebb",
+      "game": "奥秘消退",
       "gameAliases": [
         "Esoteric Ebb"
       ],
@@ -909,13 +939,19 @@
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/EsotericEbb_Chinese"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科与 indienova 使用的中文名"
+        }
+      }
     },
     {
       "id": "of-the-devil-chinese",
       "section": "zh",
       "kind": "patch",
-      "game": "of the Devil",
+      "game": "恶魔辩护",
       "gameAliases": [
         "of the Devil"
       ],
@@ -923,7 +959,13 @@
       "author": "RandolphVI",
       "links": [
         "https://github.com/RandolphVI/oftheDevil_Chinese"
-      ]
+      ],
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Galgame Wiki 使用的中文名"
+        }
+      }
     },
     {
       "id": "007-first-light-chinese-fix",
@@ -937,8 +979,8 @@
       "title": "007 First Light Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/007FirstLight_SimplifiedChinese",
-        "https://www.nexusmods.com/007firstlight/mods/262"
+        "https://www.nexusmods.com/007firstlight/mods/262",
+        "https://github.com/intergra/007FirstLight_SimplifiedChinese"
       ]
     },
     {
@@ -953,8 +995,8 @@
       "title": "Alan Wake's American Nightmare Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese",
-        "https://www.nexusmods.com/alanwakesamericannightmare/mods/8"
+        "https://www.nexusmods.com/alanwakesamericannightmare/mods/8",
+        "https://github.com/intergra/AlanWake_AmericanNightmare_Simplified_Chinese"
       ]
     },
     {
@@ -969,8 +1011,8 @@
       "title": "Alan Wake Simplified Chinese",
       "author": "intergra",
       "links": [
-        "https://github.com/intergra/AlanWake_Simplified_Chinese",
-        "https://www.nexusmods.com/alanwake/mods/21"
+        "https://www.nexusmods.com/alanwake/mods/21",
+        "https://github.com/intergra/AlanWake_Simplified_Chinese"
       ]
     },
     {
@@ -1114,12 +1156,13 @@
       "id": "metro-exodus-enhanced-tianyajianke-ds5",
       "section": "ds5",
       "kind": "controller-mod",
-      "game": "地铁：离去 增强版",
+      "game": "地铁：离乡 增强版",
       "gameAliases": [
         "Metro Exodus Enhanced Edition",
         "Metro: Exodus",
         "Metro Exodus",
-        "地铁：离乡 增强版"
+        "地铁：离乡 增强版",
+        "地铁：离去 增强版"
       ],
       "title": "【地铁：离去】DS5 手柄适配 Mod＋单机修改器｜天涯_剑客",
       "author": "天涯_剑客",
@@ -1128,8 +1171,14 @@
         "https://www.xiaoheihe.cn/app/bbs/link/195363445"
       ],
       "features": {
-        "adaptiveTriggers": "unknown",
-        "haptics": "unknown"
+        "adaptiveTriggers": "supported",
+        "haptics": "supported"
+      },
+      "evidence": {
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "常用简体中文游戏名；未声称为本轮直连商店页核实"
+        }
       }
     },
     {
@@ -1573,7 +1622,7 @@
       "id": "aeterna-lucis-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Aeterna Lucis",
+      "game": "光之永恒",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -1595,8 +1644,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Bangumi 与 Hpoi 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Aeterna Lucis"
+      ]
     },
     {
       "id": "alan-wake-ii-native-ds5",
@@ -1631,6 +1687,7 @@
         }
       },
       "gameAliases": [
+        "Alan Wake 2",
         "Alan Wake II"
       ]
     },
@@ -1924,7 +1981,7 @@
       "id": "beamng-drive-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "BeamNG.drive",
+      "game": "车祸模拟器",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -1944,8 +2001,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科与萌娘百科记载的常用译名"
         }
-      }
+      },
+      "gameAliases": [
+        "BeamNG.drive"
+      ]
     },
     {
       "id": "beast-of-reincarnation-native-ds5",
@@ -2092,7 +2156,7 @@
       "id": "bugsnax-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Bugsnax",
+      "game": "虫子快餐店",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -2112,8 +2176,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "IGN 中国与 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Bugsnax"
+      ]
     },
     {
       "id": "cairn-native-ds5",
@@ -2262,7 +2333,7 @@
       "id": "call-of-duty-modern-warfare-4-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Call of Duty: Modern Warfare 4",
+      "game": "使命召唤：现代战争4",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -2284,8 +2355,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科、PlayStation 香港商店及 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Call of Duty: Modern Warfare 4"
+      ]
     },
     {
       "id": "call-of-duty-modern-warfare-ii-native-ds5",
@@ -2432,7 +2510,7 @@
       "id": "clive-barker-s-hellraiser-revival-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Clive Barker's Hellraiser: Revival",
+      "game": "克里夫·巴克猛鬼追魂：复苏",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -2454,8 +2532,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Saber Interactive 官方中文页与 IGN 中国使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Clive Barker's Hellraiser: Revival"
+      ]
     },
     {
       "id": "control-resonant-native-ds5",
@@ -2605,7 +2690,7 @@
       "id": "cthulhu-the-cosmic-abyss-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Cthulhu: The Cosmic Abyss",
+      "game": "克苏鲁：宇宙深渊",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -2625,8 +2710,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "巴哈姆特报道与 IGN 中国使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Cthulhu: The Cosmic Abyss",
+        "克苏鲁：恐怖深渊"
+      ]
     },
     {
       "id": "cyberpunk-2077-native-ds5",
@@ -3101,7 +3194,7 @@
       "id": "f1-2021-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "F1 2021",
+      "game": "F1® 2021",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3122,13 +3215,16 @@
           "status": "not-listed",
           "observed": "not-listed"
         }
-      }
+      },
+      "gameAliases": [
+        "F1 2021"
+      ]
     },
     {
       "id": "f1-22-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "F1 22",
+      "game": "F1® 22",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3151,13 +3247,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
         }
-      }
+      },
+      "gameAliases": [
+        "F1 22"
+      ]
     },
     {
       "id": "f1-23-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "F1 23",
+      "game": "F1® 23",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3180,13 +3279,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
         }
-      }
+      },
+      "gameAliases": [
+        "F1 23"
+      ]
     },
     {
       "id": "f1-24-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "F1 24",
+      "game": "F1® 24",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3209,13 +3311,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
         }
-      }
+      },
+      "gameAliases": [
+        "F1 24"
+      ]
     },
     {
       "id": "f1-25-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "F1 25",
+      "game": "F1® 25",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3238,7 +3343,10 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
         }
-      }
+      },
+      "gameAliases": [
+        "F1 25"
+      ]
     },
     {
       "id": "far-cry-6-native-ds5",
@@ -3450,7 +3558,7 @@
       "id": "gears-of-war-e-day-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Gears of War: E-Day",
+      "game": "战争机器：事变日",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3470,8 +3578,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "英伟达官方中文新闻及中文媒体使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Gears of War: E-Day"
+      ]
     },
     {
       "id": "ghost-of-tsushima-director-s-cut-native-ds5",
@@ -3613,7 +3728,7 @@
       "id": "halo-campaign-evolved-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Halo: Campaign Evolved",
+      "game": "光环：战役进化",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3633,8 +3748,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Halo Waypoint 官方中文页与中文维基百科使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Halo: Campaign Evolved"
+      ]
     },
     {
       "id": "hellblade-ii-senua-s-saga-native-ds5",
@@ -3844,7 +3966,7 @@
       "id": "jak-3-opengoal-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Jak 3 (OpenGOAL)",
+      "game": "杰克与达斯特3（OpenGOAL）",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3864,14 +3986,23 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Jak 3 (OpenGOAL)",
+        "杰克3",
+        "杰克和达斯特 3"
+      ]
     },
     {
       "id": "jak-ii-opengoal-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Jak II (OpenGOAL)",
+      "game": "杰克与达斯特2（OpenGOAL）",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -3891,8 +4022,17 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 与中文资料站使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Jak II (OpenGOAL)",
+        "杰克2",
+        "杰克与达斯特2"
+      ]
     },
     {
       "id": "john-carpenter-s-toxic-commando-native-ds5",
@@ -4072,7 +4212,7 @@
       "id": "marvel-s-spider-man-2-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Marvel's Spider-Man 2",
+      "game": "漫威蜘蛛侠2",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4094,8 +4234,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科与 Epic Games 中文商店使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Marvel's Spider-Man 2"
+      ]
     },
     {
       "id": "marvel-s-spider-man-remastered-native-ds5",
@@ -4137,7 +4284,7 @@
       "id": "marvel-s-spider-man-miles-morales-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Marvel's Spider-Man: Miles Morales",
+      "game": "漫威蜘蛛侠：迈尔斯·莫拉莱斯",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4159,8 +4306,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "limited-native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova、3DM 与豆瓣使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Marvel's Spider-Man: Miles Morales"
+      ]
     },
     {
       "id": "mecha-break-native-ds5",
@@ -4268,7 +4422,7 @@
       "id": "metro-exodus-enhanced-edition-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "地铁：离去 增强版",
+      "game": "地铁：离乡 增强版",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4297,14 +4451,15 @@
         }
       },
       "gameAliases": [
-        "Metro Exodus Enhanced Edition"
+        "Metro Exodus Enhanced Edition",
+        "地铁：离去 增强版"
       ]
     },
     {
       "id": "microsoft-flight-simulator-2024-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Microsoft Flight Simulator 2024",
+      "game": "微软模拟飞行2024",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4326,8 +4481,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Microsoft Flight Simulator 2024"
+      ]
     },
     {
       "id": "mindseye-native-ds5",
@@ -4369,7 +4531,7 @@
       "id": "neva-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Neva",
+      "game": "涅瓦",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4389,8 +4551,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "豆瓣与 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Neva"
+      ]
     },
     {
       "id": "neverness-to-everness-native-ds5",
@@ -4504,7 +4673,7 @@
       "id": "off-the-grid-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Off the Grid",
+      "game": "逃脱藩篱",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4524,8 +4693,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "游侠网与 OurPlay 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Off the Grid"
+      ]
     },
     {
       "id": "overwatch-2-native-ds5",
@@ -4601,7 +4777,7 @@
       "id": "painkiller-2025-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Painkiller (2025)",
+      "game": "斩妖除魔（2025）",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4621,8 +4797,18 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "native",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 与中文站点使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Painkiller (2025)",
+        "Painkiller",
+        "斩妖除魔 重制版",
+        "恐惧杀手"
+      ]
     },
     {
       "id": "ratchet-clank-rift-apart-native-ds5",
@@ -4770,7 +4956,7 @@
       "id": "roadcraft-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "RoadCraft",
+      "game": "灾后修复师",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4792,8 +4978,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "游侠网与 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "RoadCraft"
+      ]
     },
     {
       "id": "s-t-a-l-k-e-r-2-heart-of-chornobyl-native-ds5",
@@ -4973,7 +5166,7 @@
       "id": "scars-above-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Scars Above",
+      "game": "伤痕累累",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -4995,14 +5188,21 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "豆瓣、indienova 与巴哈姆特使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Scars Above"
+      ]
     },
     {
       "id": "screamer-2026-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Screamer (2026)",
+      "game": "惊爆实感赛车",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5022,8 +5222,17 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "native",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "巴哈姆特与代理商中文页面使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Screamer (2026)",
+        "Screamer",
+        "尖啸"
+      ]
     },
     {
       "id": "sea-of-thieves-native-ds5",
@@ -5065,7 +5274,7 @@
       "id": "season-a-letter-to-the-future-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "SEASON: A letter to the future",
+      "game": "寄梦远方",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5087,8 +5296,15 @@
           "basis": "用户提供截图；名称与状态图标清晰可辨",
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "observed": "native"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova、Hpoi 等中文资料库使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "SEASON: A letter to the future"
+      ]
     },
     {
       "id": "signalis-native-ds5",
@@ -5128,7 +5344,7 @@
       "id": "silent-hill-townfall-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Silent Hill: Townfall",
+      "game": "寂静岭：小镇陷落",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5148,8 +5364,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "百度百科与 3DM 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Silent Hill: Townfall",
+        "寂静岭：陨落小镇"
+      ]
     },
     {
       "id": "skull-and-bones-native-ds5",
@@ -5406,7 +5630,7 @@
       "id": "test-drive-unlimited-solar-crown-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Test Drive Unlimited Solar Crown",
+      "game": "无限试驾：太阳王冠",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5426,14 +5650,21 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Test Drive Unlimited Solar Crown"
+      ]
     },
     {
       "id": "the-chant-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "The Chant",
+      "game": "邪吟",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5453,8 +5684,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "豆瓣、TapTap 与 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "The Chant"
+      ]
     },
     {
       "id": "the-crew-motorfest-native-ds5",
@@ -5780,7 +6018,7 @@
       "id": "tom-clancy-s-rainbow-six-extraction-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Tom Clancy's Rainbow Six Extraction",
+      "game": "彩虹六号：异种",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5800,8 +6038,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中国大陆常用中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Tom Clancy's Rainbow Six Extraction"
+      ]
     },
     {
       "id": "tom-clancy-s-rainbow-six-siege-native-ds5",
@@ -5841,7 +6086,7 @@
       "id": "tony-hawk-s-pro-skater-3-4-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Tony Hawk's Pro Skater 3 + 4",
+      "game": "托尼霍克：职业滑板手 3+4",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -5861,8 +6106,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "游民星空与 IT之家使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Tony Hawk's Pro Skater 3 + 4",
+        "托尼霍克职业滑板3+4"
+      ]
     },
     {
       "id": "uncharted-legacy-of-thieves-collection-native-ds5",
@@ -6116,7 +6369,7 @@
       "id": "wrc-10-fia-world-rally-championship-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "WRC 10: FIA World Rally Championship",
+      "game": "世界汽车拉力锦标赛10",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6136,14 +6389,21 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "百度百科与豆瓣使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "WRC 10: FIA World Rally Championship"
+      ]
     },
     {
       "id": "wrc-generations-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "WRC Generations",
+      "game": "世界汽车拉力锦标赛：新世代",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6163,8 +6423,16 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 与游民星空使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "WRC Generations",
+        "FIA 世界汽车拉力锦标赛：新世代"
+      ]
     },
     {
       "id": "yakuza-kiwami-3-dark-ties-native-ds5",
@@ -6376,7 +6644,7 @@
       "id": "arc-raiders-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "ARC Raiders",
+      "game": "弧光猎人",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6396,8 +6664,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "国服官方站点与 IT之家等报道使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "ARC Raiders"
+      ]
     },
     {
       "id": "assassin-s-creed-mirage-native-ds5",
@@ -6506,7 +6781,7 @@
       "id": "ea-sports-wrc-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "EA Sports WRC",
+      "game": "EA SPORTS™ WRC",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6527,13 +6802,16 @@
           "status": "not-listed",
           "observed": "not-listed"
         }
-      }
+      },
+      "gameAliases": [
+        "EA Sports WRC"
+      ]
     },
     {
       "id": "fantasian-neo-dimension-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Fantasian Neo Dimension",
+      "game": "FANTASIAN 新次元",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6553,14 +6831,22 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "巴哈姆特与 Square Enix 亚洲新闻使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Fantasian Neo Dimension",
+        "幻想曲：新维度"
+      ]
     },
     {
       "id": "luto-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Luto",
+      "game": "哀悼",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6580,8 +6866,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 与中文站点使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Luto"
+      ]
     },
     {
       "id": "marathon-2026-native-ds5",
@@ -6723,7 +7016,7 @@
       "id": "mixtape-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Mixtape",
+      "game": "混音青春",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -6743,8 +7036,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Steam 简中页面简介使用《混音青春 Mixtape》"
         }
-      }
+      },
+      "gameAliases": [
+        "Mixtape"
+      ]
     },
     {
       "id": "mortal-shell-ii-native-ds5",
@@ -6812,40 +7112,6 @@
       },
       "gameAliases": [
         "Ninja Gaiden 4"
-      ]
-    },
-    {
-      "id": "onimusha-way-of-the-sword-native-ds5",
-      "section": "ds5",
-      "kind": "native",
-      "game": "鬼武者 Way of the Sword",
-      "title": "DualSense 原生支持",
-      "author": "",
-      "links": [],
-      "features": {
-        "adaptiveTriggers": "unknown",
-        "haptics": "unknown"
-      },
-      "evidence": {
-        "haptics": {
-          "url": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
-          "status": "hackable",
-          "basis": "用户提供截图；名称与状态图标清晰可辨",
-          "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_Dualsense_haptic_feedback",
-          "observed": "hackable"
-        },
-        "adaptiveTriggers": {
-          "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
-          "status": "hackable",
-          "observed": "hackable"
-        },
-        "chineseName": {
-          "source": "https://www.capcom-games.com/onimusha/ws/zh-hans/",
-          "status": "capcom-simplified-chinese-official-index"
-        }
-      },
-      "gameAliases": [
-        "Onimusha: Way of the Sword"
       ]
     },
     {
@@ -7049,7 +7315,7 @@
       "id": "skate-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Skate",
+      "game": "极速滑板",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7069,14 +7335,21 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "EA 官方中文页与 PlayStation 香港商店使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Skate"
+      ]
     },
     {
       "id": "sleep-awake-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Sleep Awake",
+      "game": "无眠梦魇",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7096,8 +7369,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova 与 TapTap 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Sleep Awake"
+      ]
     },
     {
       "id": "sonic-racing-crossworlds-native-ds5",
@@ -7171,7 +7451,7 @@
       "id": "still-wakes-the-deep-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Still Wakes the Deep",
+      "game": "觉醒深渊",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7191,8 +7471,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "indienova、Bangumi 与 TapTap 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Still Wakes the Deep"
+      ]
     },
     {
       "id": "stray-native-ds5",
@@ -7232,7 +7519,7 @@
       "id": "sword-of-the-sea-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Sword of the Sea",
+      "game": "海之剑",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7252,14 +7539,21 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科记载的常用译名"
         }
-      }
+      },
+      "gameAliases": [
+        "Sword of the Sea"
+      ]
     },
     {
       "id": "system-shock-2-25th-anniversary-remaster-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "System Shock 2: 25th Anniversary Remaster",
+      "game": "网络奇兵2：25周年纪念版重制版",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7279,8 +7573,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "游民星空使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "System Shock 2: 25th Anniversary Remaster"
+      ]
     },
     {
       "id": "tekken-8-native-ds5",
@@ -7320,7 +7621,7 @@
       "id": "tour-de-france-2026-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "Tour de France 2026",
+      "game": "环法自行车赛 2026",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7340,14 +7641,21 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "杉果游戏与 indienova 使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "Tour de France 2026"
+      ]
     },
     {
       "id": "war-robots-frontiers-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "War Robots: Frontiers",
+      "game": "战争机器人：前线",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7367,14 +7675,23 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "Bangumi 中文名与 IGN 中国使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "War Robots: Frontiers",
+        "机甲战队：前线",
+        "战术机甲：前线"
+      ]
     },
     {
       "id": "xdefiant-native-ds5",
       "section": "ds5",
       "kind": "native",
-      "game": "XDefiant",
+      "game": "不羁联盟",
       "title": "DualSense 原生支持",
       "author": "",
       "links": [],
@@ -7394,8 +7711,15 @@
           "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_PlayStation_adaptive_triggers",
           "status": "not-listed",
           "observed": "not-listed"
+        },
+        "chineseName": {
+          "status": "common-simplified-chinese-title",
+          "basis": "中文维基百科（中国大陆译名）与 IGN 中国使用的中文名"
         }
-      }
+      },
+      "gameAliases": [
+        "XDefiant"
+      ]
     },
     {
       "id": "the-smurfs-2-the-prisoner-of-the-green-stone-native-ds5",

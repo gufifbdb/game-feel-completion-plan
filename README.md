@@ -4,7 +4,7 @@ PC 游戏中文支持与 DualSense（DS5）体验资料索引，可按游戏名�
 
 ## 在线查看
 
-打开 [手感补完计划在线目录](https://gufifbdb.github.io/shougan-buwan-jihua/)，可搜索游戏名、别名、MOD 名称和作者，并切换中文支持或 DS5 支持分类。
+打开 [手感补完计划在线目录](https://gufifbdb.github.io/shougan-buwan-jihua/)，可搜索游戏名、别名、MOD 名称和作者，切换中文支持或 DS5 支持分类，并按 A–Z 首字母筛选子类。
 
 ## 离线查看
 
